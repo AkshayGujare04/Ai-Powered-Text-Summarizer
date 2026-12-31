@@ -86,7 +86,7 @@ streamlit run app.py
 
 **Akshay Gujare**
 
-Data Science Trainer | Data Analyst | Data Scientist | Machine Learning & Generative AI Enthusiast
+Data Analyst | Data Scientist | Machine Learning & Generative AI Enthusiast
 
 📺 YouTube: [Orion Data Scientist](https://www.youtube.com/@oriondatascience)
 
