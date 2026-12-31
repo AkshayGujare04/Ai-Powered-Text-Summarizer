@@ -25,7 +25,6 @@ This project helps users save time by extracting the most important information 
 - Python
 - Natural Language Processing (NLP)
 - Generative AI / Large Language Models (LLMs)
-- Hugging Face Transformers
 - Streamlit
 - AI Model APIs
 
@@ -44,8 +43,6 @@ AI-Text-Summarization/
 ├── app.py
 ├── requirements.txt
 ├── README.md
-└── assets/
-    └── project_screenshot.png
 ```
 
 ## ▶️ Installation & Execution
